@@ -1,0 +1,131 @@
+
+/* =========================
+   ESTILOS GENERALES
+   ========================= */
+body {
+    margin: 0;
+    background-color: #dae5fc;
+    font-family: monospace;
+    font-size: 15px;
+}
+header {
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer {
+    background-color: rgb(1, 2, 53);
+    border: none;              
+    border-radius: 0;          
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+
+
+.left-text,
+.center-text,
+.right-text {
+    color: black;
+}
+
+.left-text {
+    text-align: left;
+}
+
+.center-text {
+    text-align: center;
+}
+
+.right-text {
+    text-align: right;
+}
+
+/* =========================
+   IMÁGENES
+   ========================= */
+.center-image {
+    display: flex;
+    justify-content: center;
+}
+
+/* =========================
+   ESTRUCTURA DEL HEADER
+   ========================= */
+.head-grid-container {
+    display: grid;
+    grid-template-columns: 30% 70%;
+}
+
+/* =========================
+   CONTENEDORES GENERALES
+   ========================= */
+.box-style {
+    padding: 20px;
+}
+
+/* =========================
+   GRID PRINCIPAL DE MÉDICOS
+   ========================= */
+.main-grid-container {
+    display: grid;
+    /* aquí he usado fracciones en vez de porcentajes para darle una alineación mas exacta*/
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+.img-button-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+/* =========================
+   ESTILOS DE LOS BOTONES
+   ========================= */
+.button {
+    background-color: #0cc4f3;
+    color: rgb(0, 0, 0);
+    padding: 5px 20px;
+    font-size: 14px;
+    height: 40px;
+    cursor: pointer;
+    border-radius: 8px;
+    border: 2px solid black;
+    text-align: center;
+    display: inline-block;
+    margin: 4px;
+}
+
+/* =========================
+   ESTILOS DE LOS DOCTORES
+   ========================= */
+.doctor1,
+.doctor2,
+.doctor3 {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+
+.doctor1 {
+    background-color: #E8F2FF;    
+    border: 2px solid #9AA5B1;
+}
+
+.doctor2 {
+    background-color: #E9F7F2;   
+    border: 2px solid #9AA5B1;
+}
+
+.doctor3 {
+    background-color: #F4F6F8;    
+    border: 2px solid #9AA5B1;
+}
+
+#doctors-section {
+    padding: 20px;
+}
